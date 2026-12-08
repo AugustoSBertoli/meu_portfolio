@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://augustosbertoli.github.io/meu_portfolio/sitemap.xml

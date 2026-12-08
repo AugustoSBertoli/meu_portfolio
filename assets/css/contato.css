@@ -1,0 +1,93 @@
+/* Contato: base para celular, botões em coluna */
+
+.contato {
+    background-color: var(--background);
+    text-align: center;
+}
+
+.contato-botoes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+}
+
+.contato-botoes .btn-primary,
+.contato-botoes .btn-secondary {
+    width: 100%;
+    max-width: 320px;
+    min-width: 180px;
+}
+
+.contato-email {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+    font-size: 1rem;
+    color: var(--title);
+}
+
+.contato-dados {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--title);
+    margin-bottom: 24px;
+}
+
+.btn-copiar {
+    padding: 8px 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: var(--font-text);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--title);
+    cursor: pointer;
+    transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-copiar:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.contato-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.contato-links a {
+    color: var(--text);
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contato-links a:hover {
+    color: var(--primary);
+}
+
+/* Tablet e desktop: botões lado a lado */
+
+@media (min-width: 640px) {
+    .contato-botoes {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .contato-botoes .btn-primary,
+    .contato-botoes .btn-secondary {
+        width: auto;
+        max-width: none;
+    }
+}

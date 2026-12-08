@@ -1,0 +1,154 @@
+/* Navbar: base para celular */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: rgba(10, 10, 10, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.navbar-logo img {
+    height: 36px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.navbar-logo:hover img {
+    transform: scale(1.05);
+}
+
+.navbar-links {
+    display: none;
+    list-style: none;
+}
+
+.navbar-links a {
+    color: var(--text);
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navbar-links a span {
+    position: relative;
+}
+
+.navbar-links a span::after {
+    position: absolute;
+    right: 0;
+    bottom: -5px;
+    left: 0;
+    height: 2px;
+    background: var(--primary);
+    content: "";
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.navbar-links a:hover,
+.navbar-links a:focus-visible {
+    color: var(--title);
+}
+
+.navbar-links a:hover span::after,
+.navbar-links a:focus-visible span::after {
+    transform: scaleX(1);
+}
+
+.navbar-links a:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.navbar-cta {
+    display: none;
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.navbar-toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.navbar-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: var(--title);
+}
+
+.navbar.menu-aberto .navbar-links {
+    display: flex;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--background);
+    border-bottom: 1px solid var(--border);
+    padding: 8px 16px 16px;
+}
+
+.navbar.menu-aberto .navbar-links a {
+    display: block;
+    padding: 12px 4px;
+    border-bottom: 1px solid var(--border);
+}
+
+/* Desktop: menu completo */
+
+@media (min-width: 900px) {
+    .navbar-container {
+        height: 72px;
+        padding: 0 20px;
+        gap: 32px;
+    }
+
+    .navbar-logo img {
+        height: 40px;
+    }
+
+    .navbar-links {
+        display: flex;
+        gap: 32px;
+    }
+
+    .navbar-links a span::after {
+        bottom: -8px;
+    }
+
+    .navbar-cta {
+        display: inline-block;
+    }
+
+    .navbar-toggle {
+        display: none;
+    }
+}

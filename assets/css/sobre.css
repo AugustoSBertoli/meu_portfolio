@@ -1,0 +1,91 @@
+/* Sobre: base para celular, 1 coluna */
+
+.sobre {
+    background-color: var(--surface);
+}
+
+.sobre-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.sobre-texto .section-label {
+    margin-bottom: 12px;
+}
+
+.sobre-texto .section-title {
+    text-align: left;
+}
+
+.sobre-texto p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--text);
+    margin-bottom: 16px;
+}
+
+.sobre-card {
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.sobre-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+}
+
+.sobre-card h3 {
+    font-family: var(--font-title);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--title);
+    margin-bottom: 20px;
+}
+
+.sobre-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sobre-card li {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.sobre-card span {
+    font-size: 0.85rem;
+    color: var(--text);
+}
+
+.sobre-card strong {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--title);
+}
+
+/* Desktop: texto e cartão lado a lado */
+
+@media (min-width: 900px) {
+    .sobre-grid {
+        grid-template-columns: 1.2fr 1fr;
+        gap: 64px;
+    }
+
+    .sobre-texto p {
+        font-size: 1.05rem;
+    }
+
+    .sobre-card {
+        padding: 28px;
+    }
+}

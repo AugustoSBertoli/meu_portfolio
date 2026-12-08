@@ -1,0 +1,115 @@
+/* Hero: base para celular */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 16px 48px;
+    background-color: var(--background);
+    background-image: radial-gradient(ellipse at top, rgba(37, 99, 235, 0.12) 0%, transparent 60%);
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    animation: hero-entrar 0.7s ease both;
+}
+
+@keyframes hero-entrar {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero h1 {
+    font-family: var(--font-title);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--title);
+    margin-bottom: 12px;
+}
+
+.hero-role {
+    font-family: var(--font-title);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 24px;
+}
+
+.hero-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text);
+    max-width: 620px;
+    margin: 0 auto 36px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.hero-buttons .btn-primary,
+.hero-buttons .btn-secondary {
+    width: 100%;
+}
+
+/* Tablet */
+
+@media (min-width: 640px) {
+    .hero {
+        padding: 140px 20px 64px;
+    }
+
+    .hero h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero-buttons {
+        flex-direction: row;
+    }
+
+    .hero-buttons .btn-primary,
+    .hero-buttons .btn-secondary {
+        width: auto;
+    }
+}
+
+/* Desktop */
+
+@media (min-width: 1024px) {
+    .hero {
+        padding: 160px 20px 80px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.2rem, 5vw, 3.8rem);
+    }
+
+    .hero-role {
+        font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+    }
+
+    .hero-text {
+        font-size: clamp(1rem, 2vw, 1.2rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-content {
+        animation: none;
+    }
+}

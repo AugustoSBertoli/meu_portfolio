@@ -1,0 +1,76 @@
+/* Skills: base para celular, 1 coluna */
+
+.skills {
+    background-color: var(--background);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.skills-col {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px 20px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.skills-col:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+}
+
+.skills-col h3 {
+    font-family: var(--font-title);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--title);
+    margin-bottom: 16px;
+}
+
+.skills-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.skills-list li {
+    padding: 10px 14px;
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: var(--title);
+    transition: border-color 0.3s ease;
+}
+
+.skills-list li:hover {
+    border-color: var(--primary);
+}
+
+/* Tablet: 2 colunas */
+
+@media (min-width: 640px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+}
+
+/* Desktop: 3 colunas */
+
+@media (min-width: 1024px) {
+    .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .skills-col {
+        padding: 28px 24px;
+    }
+}

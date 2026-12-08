@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO -->
+    <title>Augusto Bertoli | Desenvolvedor Front-End Júnior</title>
+    <meta name="description"
+        content="Portfólio de Augusto Bertoli, desenvolvedor front-end júnior de São Paulo. Projetos em HTML, CSS, JavaScript e React, como Cardápio Digital e MyCine.">
+    <meta name="author" content="Augusto Bertoli">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0A0A0A">
+    <link rel="canonical" href="https://augustosbertoli.github.io/meu_portfolio/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Augusto Bertoli | Desenvolvedor Front-End Júnior">
+    <meta property="og:description"
+        content="Portfólio de Augusto Bertoli, desenvolvedor front-end júnior de São Paulo. Projetos em HTML, CSS, JavaScript e React, como Cardápio Digital e MyCine.">
+    <meta property="og:url" content="https://augustosbertoli.github.io/meu_portfolio/">
+    <meta property="og:image" content="https://augustosbertoli.github.io/meu_portfolio/assets/img/logo.png">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="1024">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Augusto Bertoli">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Augusto Bertoli | Desenvolvedor Front-End Júnior">
+    <meta name="twitter:description"
+        content="Portfólio de Augusto Bertoli, desenvolvedor front-end júnior de São Paulo. Projetos em HTML, CSS, JavaScript e React, como Cardápio Digital e MyCine.">
+    <meta name="twitter:image" content="https://augustosbertoli.github.io/meu_portfolio/assets/img/logo.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Structured Data: Person -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Augusto Bertoli",
+        "jobTitle": "Desenvolvedor Front-End Júnior",
+        "url": "https://augustosbertoli.github.io/meu_portfolio/",
+        "email": "augustosbertoli@gmail.com",
+        "telephone": "+55 11 94580-6984",
+        "sameAs": [
+            "https://github.com/AugustoSBertoli",
+            "https://www.linkedin.com/in/augusto-de-souza-bertoli",
+            "https://instagram.com/augusto.bertoli"
+        ]
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="navbar-container container">
+            <a href="#home" class="navbar-logo" aria-label="Augusto Bertoli, início">
+                <img src="assets/img/logo.png" alt="Logo Augusto Bertoli">
+            </a>
+
+            <nav aria-label="Navegação principal">
+                <ul class="navbar-links">
+                    <li><a href="#home"><span>Home</span></a></li>
+                    <li><a href="#projetos"><span>Projetos</span></a></li>
+                    <li><a href="#sobre"><span>Sobre</span></a></li>
+                    <li><a href="#skills"><span>Skills</span></a></li>
+                    <li><a href="#formacao"><span>Formação</span></a></li>
+                    <li><a href="#contato"><span>Contato</span></a></li>
+                </ul>
+            </nav>
+
+            <a href="#contato" class="btn-primary navbar-cta">Entrar em contato</a>
+
+            <button class="navbar-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-content container">
+                <h1>Augusto de Souza Bertoli</h1>
+                <p class="hero-role">Desenvolvedor Front-End Júnior</p>
+                <p class="hero-text">
+                    Desenvolvedor front-end júnior de São Paulo. Formado em ADS na UNIP e pós-graduado em Front-End na
+                    Anhanguera. Crio sites e interfaces com HTML, CSS, JavaScript e React, como o Cardápio Digital e o
+                    MyCine.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projetos" class="btn-primary">Ver projetos</a>
+                    <a href="https://github.com/AugustoSBertoli" target="_blank" rel="noopener"
+                        class="btn-secondary">GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projetos -->
+<section class="projetos fade-in" id="projetos">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Projetos</span>
+            <h2 class="section-title">O que eu já construí</h2>
+            <p class="section-sub">Projetos reais, publicados e com código aberto. Os dois primeiros são os que melhor mostram meu trabalho atual.</p>
+        </div>
+
+        <div class="projetos-grid">
+            <article class="projeto-card fade-in">
+                <div class="projeto-content">
+                    <span class="projeto-tag">React</span>
+                    <img class="projeto-imagem" src="assets/img/cardapio.jpg" alt="Tela do Cardápio Digital com a lista de itens">
+                    <h3>Cardápio Digital, Hamburgueria</h3>
+                    <p>Cardápio digital responsivo com carrinho, customização de produtos e persistência em localStorage.</p>
+                    <p class="projeto-stack">React, Context API, useReducer, CSS</p>
+                    <a href="https://augustosbertoli.github.io/cardapio-react" target="_blank" rel="noopener" class="projeto-link">Ver site</a>
+                </div>
+            </article>
+
+            <article class="projeto-card fade-in">
+                <div class="projeto-content">
+                    <span class="projeto-tag">JavaScript e API</span>
+                    <img class="projeto-imagem" src="assets/img/mycine.png" alt="Tela do MyCine com filmes de animação">
+                    <h3>MyCine</h3>
+                    <p>Aplicação de descoberta de filmes consumindo a API do TMDB, com busca, favoritos e listas personalizadas.</p>
+                    <p class="projeto-stack">HTML5, CSS3, JavaScript, TMDB API</p>
+                    <a href="https://augustosbertoli.github.io/MyCine/Cadastro/login.html" target="_blank" rel="noopener" class="projeto-link">Ver site</a>
+                </div>
+            </article>
+
+            <article class="projeto-card fade-in">
+                <div class="projeto-content">
+                    <span class="projeto-tag">HTML, CSS e JavaScript</span>
+                    <img class="projeto-imagem" src="assets/img/loja-de-carros.png" alt="Tela da Loja de Carros com um Audi Q8">
+                    <h3>Loja de Carros</h3>
+                    <p>Site multi-páginas com catálogo de veículos, galeria e contato via WhatsApp.</p>
+                    <p class="projeto-stack">HTML5, CSS3, JavaScript</p>
+                    <a href="https://augustosbertoli.github.io/LojaDeCarros" target="_blank" rel="noopener" class="projeto-link">Ver site</a>
+                </div>
+            </article>
+
+            <article class="projeto-card fade-in">
+                <div class="projeto-content">
+                    <span class="projeto-tag">HTML, CSS e JavaScript</span>
+                    <img class="projeto-imagem" src="assets/img/seu-noura.jpg" alt="Tela do Seu Noura Tech Support">
+                    <h3>Seu Noura Tech Suporte</h3>
+                    <p>Interface de atendimento com chatbot para suporte técnico.</p>
+                    <p class="projeto-stack">HTML5, CSS3, JavaScript</p>
+                    <a href="https://augustosbertoli.github.io/SeuNouraTechSuporte" target="_blank" rel="noopener" class="projeto-link">Ver site</a>
+                </div>
+            </article>
+
+            <article class="projeto-card fade-in">
+                <div class="projeto-content">
+                    <span class="projeto-tag">HTML e CSS</span>
+                    <img class="projeto-imagem" src="assets/img/alurabooks.png" alt="Tela da AluraBooks com lançamentos de livros">
+                    <h3>AluraBooks</h3>
+                    <p>Clone responsivo da AluraBooks, com carrossel e layout mobile-first.</p>
+                    <p class="projeto-stack">HTML5, CSS3</p>
+                    <a href="https://augustosbertoli.github.io/alurabooks" target="_blank" rel="noopener" class="projeto-link">Ver site</a>
+                </div>
+            </article>
+
+            <article class="projeto-card fade-in">
+                <div class="projeto-content">
+                    <span class="projeto-tag">HTML e CSS</span>
+                    <img class="projeto-imagem" src="assets/img/alura-plus.png" alt="Tela do Alura+ com o Combo+">
+                    <h3>Alura+</h3>
+                    <p>Landing page do Alura+, com layout responsivo e foco em conversão.</p>
+                    <p class="projeto-stack">HTML5, CSS3</p>
+                    <a href="https://augustosbertoli.github.io/site_alura_plus/" target="_blank" rel="noopener" class="projeto-link">Ver site</a>
+                </div>
+            </article>
+
+            <article class="projeto-card fade-in">
+                <div class="projeto-content">
+                    <span class="projeto-tag">JavaScript</span>
+                    <img class="projeto-imagem" src="assets/img/devfinance.jpg" alt="Tela do DevFinance com saldo, entradas e saídas">
+                    <h3>DevFinance</h3>
+                    <p>Controle financeiro com saldo, entradas, saídas e histórico de transações.</p>
+                    <p class="projeto-stack">HTML5, CSS3, JavaScript</p>
+                </div>
+            </article>
+
+            <article class="projeto-card fade-in">
+                <div class="projeto-content">
+                    <span class="projeto-tag">JavaScript</span>
+                    <img class="projeto-imagem" src="assets/img/carrinho-de-compras.png" alt="Tela do Carrinho de Compras com produtos e total">
+                    <h3>Carrinho de Compras</h3>
+                    <p>Carrinho de compras em JavaScript, com seleção de produtos, quantidades e cálculo do total.</p>
+                    <p class="projeto-stack">HTML5, CSS3, JavaScript</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+        <!-- Sobre -->
+        <section class="sobre fade-in" id="sobre">
+            <div class="container">
+                <div class="sobre-grid">
+                    <div class="sobre-texto">
+                        <span class="section-label">Sobre</span>
+                        <h2 class="section-title">Olá! Eu sou o Augusto Bertoli.</h2>
+                        <p>
+                            Sou desenvolvedor Front-End Júnior de São Paulo, formado em Análise e
+                            Desenvolvimento de Sistemas pela UNIP e pós-graduado em Desenvolvimento
+                            Front-End pela Anhanguera.
+                        </p>
+                        <p>
+                            Estou em busca da minha primeira oportunidade formal na área. Aprendo
+                            rápido, gosto de resolver problemas e de ver o código virando um
+                            produto que as pessoas usam de verdade.
+                        </p>
+                        <p>
+                            Fora da tela, treino muay thai, futsal e academia, e estudo inglês para
+                            trabalhar com documentação e conteúdo técnico.
+                        </p>
+                    </div>
+                    <aside class="sobre-card">
+                        <h3>Informações rápidas</h3>
+                        <ul>
+                            <li><span>Nome</span><strong>Augusto de Souza Bertoli</strong></li>
+                            <li><span>Área</span><strong>Front-End Júnior</strong></li>
+                            <li><span>Local</span><strong>São Paulo, SP</strong></li>
+                            <li><span>Formação</span><strong>ADS, UNIP</strong></li>
+                            <li><span>Pós</span><strong>Front-End, Anhanguera</strong></li>
+                            <li><span>Status</span><strong>Buscando primeira oportunidade</strong></li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+<section class="skills fade-in" id="skills">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Skills</span>
+            <h2 class="section-title">Tecnologias que eu uso</h2>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skills-col fade-in">
+                <h3>Front-end</h3>
+                <ul class="skills-list">
+                    <li><strong>HTML5</strong></li>
+                    <li><strong>CSS3</strong></li>
+                    <li><strong>JavaScript (ES6+)</strong></li>
+                    <li><strong>React</strong></li>
+                </ul>
+            </div>
+            <div class="skills-col fade-in">
+                <h3>Ferramentas</h3>
+                <ul class="skills-list">
+                    <li><strong>Git e GitHub</strong></li>
+                    <li><strong>Vite e npm</strong></li>
+                    <li><strong>GitHub Pages e Vercel</strong></li>
+                    <li><strong>APIs REST</strong></li>
+                </ul>
+            </div>
+            <div class="skills-col fade-in">
+                <h3>Outras linguagens</h3>
+                <ul class="skills-list">
+                    <li><strong>C</strong></li>
+                    <li><strong>C#</strong></li>
+                    <li><strong>Python</strong></li>
+                    <li><strong>SQL</strong></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Formação -->
+        <section class="formacao fade-in" id="formacao">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Formação</span>
+                    <h2 class="section-title">Minha jornada acadêmica</h2>
+                </div>
+
+                <div class="formacao-lista">
+                    <article class="formacao-item fade-in">
+                        <h3>Análise e Desenvolvimento de Sistemas</h3>
+                        <p class="formacao-inst">UNIP, Graduação, Fev/2024 a Dez/2025</p>
+                    </article>
+                    <article class="formacao-item fade-in">
+                        <h3>Pós-graduação em Desenvolvimento Front-End</h3>
+                        <p class="formacao-inst">Anhanguera EAD, Pós-graduação, Fev/2026 a Dez/2026</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section class="contato fade-in" id="contato">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Contato</span>
+                    <h2 class="section-title">Vamos conversar?</h2>
+                    <p class="section-sub">Estou aberto a oportunidades de Front-End Júnior e a outros papéis de entrada
+                        em TI. Respondo por e-mail e WhatsApp.</p>
+                </div>
+
+                <div class="contato-botoes">
+                    <a href="mailto:augustosbertoli@gmail.com" class="btn-primary">Enviar e-mail</a>
+                    <a href="https://wa.me/5511945806984" target="_blank" rel="noopener"
+                        class="btn-secondary">WhatsApp</a>
+                    <a href="https://www.linkedin.com/in/augusto-de-souza-bertoli" target="_blank" rel="noopener"
+                        class="btn-secondary">LinkedIn</a>
+                </div>
+
+                <p class="contato-dados">augustosbertoli@gmail.com<br>(11) 94580-6984</p>
+
+                <p class="contato-email">
+                    <span id="email-texto">augustosbertoli@gmail.com</span>
+                    <button type="button" class="btn-copiar" id="btn-copiar-email">Copiar e-mail</button>
+                </p>
+
+                <ul class="contato-links">
+                    <li><a href="https://github.com/AugustoSBertoli" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a href="https://www.instagram.com/augusto.bertoli" target="_blank" rel="noopener">Instagram</a>
+                    </li>
+                    <li><a href="https://devaugustobertoli.vercel.app" target="_blank" rel="noopener">Site de
+                            freelancer</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container container">
+            <h3>Augusto Bertoli</h3>
+            <p>Desenvolvedor Front-End Júnior, São Paulo, SP.</p>
+            <p class="footer-copy">© <span id="ano-atual">2026</span> Augusto Bertoli. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
